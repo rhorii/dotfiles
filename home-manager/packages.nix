@@ -12,5 +12,8 @@
 
     # Finance
     ledger
+
+    # Cloud
+    awscli2
   ];
 }
